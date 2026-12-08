@@ -1,16 +1,15 @@
-## Hi there 👋
+### 👋 Welcome to [CBM] Cassy Blair Modding!
 
-<!--
-**Cassy-Blair/Cassy-Blair** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Modder for **Farming Simulator 25 (FS25 / LS25)** – creating gameplay scripts, vehicles, equipment, and addons.
 
-Here are some ideas to get you started:
+🚜 **[Official Giants ModHub (FS25 Mods)](https://farming-simulator.com/mods.php?title=fs2025&filter=org&org_id=185413&page=0)**  
+👑 **[KingMods Profile](https://www.kingmods.net/en/profile/cassy-blair)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👋 Willkommen bei [CBM] Cassy Blair Modding!
+
+Modder für den **Landwirtschafts-Simulator 25 (LS25 / FS25)** – Gameplay-Skripte, Fahrzeuge, Geräte und Addons.
+
+🚜 **[Offizieller Giants ModHub (LS25 Mods)](https://farming-simulator.com/mods.php?title=fs2025&filter=org&org_id=185413&page=0)**  
+👑 **[KingMods-Profil](https://www.kingmods.net/de/profilseite/cassy-blair)**
