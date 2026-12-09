@@ -1,6 +1,6 @@
 <img width="1740" height="544" alt="Farming_Simulator_25_CBM_GitHub" src="https://github.com/user-attachments/assets/078be736-eb80-4658-90f3-14494a2d2b3b" />
 
-### 👋 Welcome to [CBM] Cassy Blair Modding!
+### 👋🏼 Welcome to [CBM] Cassy Blair Modding!
 
 Modder for **Farming Simulator 25 (FS25 / LS25)** – creating gameplay scripts, vehicles, equipment, and addons.
 
@@ -9,7 +9,7 @@ Modder for **Farming Simulator 25 (FS25 / LS25)** – creating gameplay scripts,
 
 ---
 
-### 👋 Willkommen bei [CBM] Cassy Blair Modding!
+### 👋🏼 Willkommen bei [CBM] Cassy Blair Modding!
 
 Modderin für den **Landwirtschafts-Simulator 25 (LS25 / FS25)** – Gameplay-Skripte, Fahrzeuge, Geräte und Addons.
 
