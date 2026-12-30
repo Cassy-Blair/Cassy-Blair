@@ -1,4 +1,4 @@
-<img width="1740" height="544" alt="Farming_Simulator_25_CBM_GitHub" src="https://github.com/user-attachments/assets/078be736-eb80-4658-90f3-14494a2d2b3b" />
+<img width="87%" alt="Farming_Simulator_25_CBM_GitHub" src="https://github.com/user-attachments/assets/078be736-eb80-4658-90f3-14494a2d2b3b" />
 
 ### 👋🏼 Welcome to [CBM] Cassy Blair Modding!
 
