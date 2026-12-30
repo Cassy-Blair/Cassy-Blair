@@ -20,7 +20,14 @@ Modderin für den **Landwirtschafts-Simulator 25 (LS25 / FS25)** – Gameplay-Sk
 
 ### 🏆 Official GIANTS Software Award / Offizielle GIANTS-Software-Auszeichnung
 
-<p align="center"> <img src="https://github.com/user-attachments/assets/85e56c85-6347-4d12-862f-ace0335df2f8" alt="GIANTS Software Award – [CBM] Cassy Blair Modding" width="320" />
-
-Awarded by **GIANTS Software** for community contributions (`[CBM] Cassy Blair Modding`).  
-Verliehen von **GIANTS Software** für Beiträge in der LS-Community (`[CBM] Cassy Blair Modding`).
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/85e56c85-6347-4d12-862f-ace0335df2f8" alt="GIANTS Software Award – [CBM] Cassy Blair Modding" width="240" />
+    </td>
+    <td>
+      Awarded by <strong>GIANTS Software</strong> for community contributions (<code>[CBM] Cassy Blair Modding</code>).<br><br>
+      Verliehen von <strong>GIANTS Software</strong> für Beiträge in der LS-Community (<code>[CBM] Cassy Blair Modding</code>).
+    </td>
+  </tr>
+</table>
